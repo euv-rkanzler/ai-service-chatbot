@@ -1,0 +1,10 @@
+requests
+sqlalchemy
+databases[sqlite]
+pydantic-settings
+beautifulsoup4
+markdownify
+tenacity
+pathspec
+langdetect
+atlas-provider-sqlalchemy

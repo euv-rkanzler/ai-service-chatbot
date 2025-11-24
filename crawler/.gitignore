@@ -1,0 +1,14 @@
+# Environments
+.env
+venv/
+
+# Python bytecode cache files
+__pycache__/
+
+# Logfile
+crawler.log
+
+# Database
+chatbot.db
+chatbot.db-shm
+chatbot.db-wal
